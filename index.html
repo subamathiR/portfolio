@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subamathi R  Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<canvas id="sparkles"></canvas>
+
+<div class="aurora-bg">
+  <span class="blob blob1"></span>
+  <span class="blob blob2"></span>
+  <span class="blob blob3"></span>
+</div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-brand"><span class="brand-bracket"></span>SUBAMATHI R<span class="brand-bracket"></span></div>
+  <ul class="nav-links">
+    <li><a href="#home" class="nav-link active" data-target="home">home</a></li>
+    <li><a href="#about" class="nav-link" data-target="about">about</a></li>
+    <li><a href="#skills" class="nav-link" data-target="skills">skills</a></li>
+    <li><a href="#projects" class="nav-link" data-target="projects">projects</a></li>
+    <li><a href="#certification" class="nav-link" data-target="certification">certification</a></li>
+    <li><a href="#contact" class="nav-link" data-target="contact">contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+      <i class="fa-solid fa-sun sun-icon"></i>
+      <i class="fa-solid fa-moon moon-icon"></i>
+      <span class="toggle-knob"></span>
+    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+
+    <div class="intro-panel reveal">
+      <p class="intro-eyebrow"><span class="dot-live"></span> <span id="typedStatus"></span><span class="type-cursor">|</span></p>
+      <h1 class="intro-title">Hi, I'm <span class="intro-accent">Subamathi R</span></h1>
+      <p class="intro-text">An aspiring Full Stack Developer passionate about building user-focused applications, exploring UI/UX Design, and transforming data into meaningful insights.</p>
+      <div class="intro-stats">
+        <div class="intro-stat"><strong>8.54</strong><span>CGPA</span></div>
+        <div class="intro-stat"><strong>6+</strong><span>Projects</span></div>
+        <div class="intro-stat"><strong>1</strong><span>Internship</span></div>
+      </div>
+    </div>
+
+    <div class="hero-side reveal">
+      <div class="photo-frame" id="photoFrame">
+        <img id="profileImg" src="mathi photo.jpeg" alt="Subamathi R" style="display:block;">
+        <div class="photo-ring"></div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary"><span>View Projects</span><i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-ghost">Contact</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="scroll-cue"><span></span>scroll</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <h2>About Me</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="glass-card reveal">
+      <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <h3>Academics</h3>
+      <div class="edu-list">
+
+        <div class="edu-item">
+          <strong>B.E Computer Science and Engineering</strong> — Dr. N.G.P. Institute of Technology
+          <span class="edu-score">8.54 CGPA</span>
+        </div>
+
+        <div class="edu-item">
+          <strong>HSC</strong> —  PSG Sarvajana Higher Secondary School
+          <span class="edu-score">88.83%</span>
+        </div>
+
+        <div class="edu-item">
+          <strong>SSLC</strong> —  PSG Sarvajana Higher Secondary School
+        </div>
+
+      </div>
+    </div>
+
+    <div class="glass-card reveal">
+      <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+      <h3>Internship</h3>
+      <p style="margin-bottom:14px;"><strong style="color:var(--text);">Internship on Web Development</strong><br>
+      MIST Software Solutions Pvt. Ltd., Coimbatore<br>
+      June 2025 (15 days)</p>
+      <ul style="color:var(--muted); line-height:1.8; font-size:14.5px; padding-left:20px; list-style:disc; margin-bottom:20px;">
+        <li>Contributed to a real-time web development project</li>
+        <li>Implemented SSO-based authentication</li>
+        <li>Practiced core web development concepts and workflows</li>
+        <li>Collaborated with the development team</li>
+      </ul>
+      <button class="btn-primary cert-chip" data-cert="internship" data-label="Internship Certificate" style="border-radius:100px; width:auto;">
+        <i class="fa-solid fa-certificate"></i><span>View Certificate</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="section-head reveal">
+    <h2>Skills</h2>
+  </div>
+
+  <div class="skills-grid reveal">
+    <div class="skill-pill" style="--lvl:90%"><i class="fa-brands fa-html5"></i><span>HTML</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:85%"><i class="fa-brands fa-css3-alt"></i><span>CSS</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:80%"><i class="fa-brands fa-js"></i><span>JavaScript</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:75%"><i class="fa-brands fa-react"></i><span>React</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:70%"><i class="fa-brands fa-node-js"></i><span>Node.js</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:75%"><i class="fa-solid fa-database"></i><span>SQL</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:95%"><i class="fa-brands fa-java"></i><span>Java</span><div class="bar"><div class="fill"></div></div></div>
+    <div class="skill-pill" style="--lvl:80%"><i class="fa-solid fa-pen-ruler"></i><span>UI / UX</span><div class="bar"><div class="fill"></div></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <h2>Projects</h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+        <span class="project-tag">Website</span>
+      </div>
+      <h3>AI Chatbot</h3>
+      <p>A conversational chatbot interface built to handle simple Q&A interactions in real time.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/AI-Chatbot/" target="_blank" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/AI-Chatbot" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-list-check"></i></div>
+        <span class="project-tag">JS</span>
+      </div>
+      <h3>ToDo List</h3>
+      <p>A clean task manager for organizing daily to-dos with add, complete, and delete actions.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/ToDoList/" target="_blank" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/ToDoList" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <span class="project-tag">Web App</span>
+      </div>
+      <h3>Placevora</h3>
+      <p>A placement preparation platform helping students practice and track interview readiness.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/Placement-Preparation-website/" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/Placement-Preparation" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-school"></i></div>
+        <span class="project-tag">Website</span>
+      </div>
+      <h3>Coaching Website</h3>
+      <p>A responsive site for a coaching center showcasing courses, faculty, and enrollment info.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/Coaching-Website/" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/Coaching-Website" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-question"></i></div>
+        <span class="project-tag">Web App</span>
+      </div>
+      <h3>Online Quiz System</h3>
+      <p>An interactive quiz platform with instant scoring for self-paced learning and practice.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/online-quiz-system/" target="_blank" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/online-quiz-system" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-shirt"></i></div>
+        <span class="project-tag">Website</span>
+      </div>
+      <h3>Fashion AI</h3>
+      <p>A concept tool exploring AI-assisted outfit suggestions based on style preferences.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/Fashion-AI/" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/Fashion-AI" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-top">
+        <div class="project-icon"><i class="fa-solid fa-cookie"></i></div>
+        <span class="project-tag">Website</span>
+      </div>
+      <h3>Bakery</h3>
+      <p>A warm, visual storefront site for a bakery brand with menu and ordering details.</p>
+      <div class="project-links">
+        <a href="https://subamathir.github.io/bakery/" target="_blank" class="link-btn link-live"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+        <a href="https://github.com/subamathiR/bakery" target="_blank" class="link-btn link-gh"><i class="fa-brands fa-github"></i> Code</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATION -->
+<section id="certification" class="section">
+  <div class="section-head reveal">
+    <h2>Certifications</h2>
+  </div>
+
+  <div class="glass-card span-2 reveal">
+    <div class="card-icon"><i class="fa-solid fa-certificate"></i></div>
+    <h3>My Certificates </h3>
+    <div class="cert-chips">
+      <button class="cert-chip" data-cert="responsive" data-label="Responsive Web Design">
+        <i class="fa-solid fa-file-image"></i> Responsive Web Design
+      </button>
+      <button class="cert-chip" data-cert="uiux" data-label="UI / UX Design">
+        <i class="fa-solid fa-file-image"></i> UI / UX Design
+      </button>
+      <button class="cert-chip" data-cert="fullstack" data-label="Full Stack Development">
+        <i class="fa-solid fa-file-image"></i> Full Stack Development
+      </button>
+      <button class="cert-chip" data-cert="analytics" data-label="Data Analytics">
+        <i class="fa-solid fa-file-image"></i> Data Analytics
+      </button>
+      <button class="cert-chip" data-cert="genai" data-label="Gen AI 101 — FutureSkills Prime / Nasscom">
+        <i class="fa-solid fa-file-image"></i> Gen AI 101
+      </button>
+      <button class="cert-chip" data-cert="gemini" data-label="Google Gemini Ambassador — Participation">
+        <i class="fa-solid fa-file-image"></i> Google Gemini Ambassador
+      </button>
+      <button class="cert-chip" data-cert="tata" data-label="Tata Crucible Campus Quiz — Participation">
+        <i class="fa-solid fa-file-image"></i> Tata Crucible Quiz
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="section-head reveal">
+    <h2>Contact</h2>
+  </div>
+
+  <div class="contact-wrap reveal">
+    <div class="editor-window">
+      <div class="editor-titlebar">
+        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+        <div class="tab"></div>
+      </div>
+      <div class="editor-body contact-body">
+
+        <a href="mailto:subamathi881@gmail.com" class="contact-row">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div><div class="contact-label">email</div><div class="contact-value">subamathi881@gmail.com</div></div>
+          <i class="fa-solid fa-arrow-up-right-from-square open-icon"></i>
+        </a>
+
+        <a href="tel:+919092836476" class="contact-row">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div><div class="contact-label">phone</div><div class="contact-value">+91 9092836476</div></div>
+          <i class="fa-solid fa-arrow-up-right-from-square open-icon"></i>
+        </a>
+
+        <a href="https://github.com/subamathiR" target="_blank" class="contact-row">
+          <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+          <div><div class="contact-label">github</div><div class="contact-value">https://github.com/subamathiR</div></div>
+          <i class="fa-solid fa-arrow-up-right-from-square open-icon"></i>
+        </a>
+
+        <a href="https://leetcode.com/u/SubamathiR/" target="_blank" class="contact-row">
+          <div class="contact-icon"><i class="fa-solid fa-code"></i></div>
+          <div><div class="contact-label">leetcode</div><div class="contact-value">https://leetcode.com/u/SubamathiR/</div></div>
+          <i class="fa-solid fa-arrow-up-right-from-square open-icon"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/subamathi-r-993878297" target="_blank" class="contact-row">
+          <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div><div class="contact-label">linkedin</div><div class="contact-value">linkedin.com/in/subamathi-r-993878297</div></div>
+          <i class="fa-solid fa-arrow-up-right-from-square open-icon"></i>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 <span>Subamathi R</span> </p>
+</footer>
+
+<!-- CERTIFICATE MODAL -->
+<div class="modal-overlay" id="certModal">
+  <div class="modal-box">
+    <button class="modal-close" id="certModalClose"><i class="fa-solid fa-xmark"></i></button>
+    <h3 id="certModalTitle">Certificate</h3>
+    <div class="modal-body" id="certModalBody">
+      <div class="modal-empty" id="certModalEmpty">
+        <i class="fa-solid fa-file-circle-plus"></i>
+      </div>
+      <img id="certModalImg" style="display:none;" alt="Certificate preview">
+      <embed id="certModalPdf" style="display:none;" type="application/pdf">
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
